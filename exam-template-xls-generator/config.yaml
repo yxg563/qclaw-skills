@@ -1,0 +1,10 @@
+skill:
+  name: exam-template-xls-generator
+  entry: agent.py
+  template_xls: /Users/edy/Downloads/考试/模板/tpl_import_question.xls
+  template_docx: /Users/edy/Downloads/考试/模板/tpl_import_question.docx
+  output_format: xls
+  supported_sources:
+    - xls
+    - xlsx
+    - csv
